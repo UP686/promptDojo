@@ -1,0 +1,34 @@
+# ===== 密钥与敏感配置（切勿提交） =====
+.streamlit/secrets.toml
+secrets.toml
+
+# ===== 虚拟环境 / 缓存 =====
+.venv/
+.venv.bak-*/
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== 与项目无关的杂项文件（CTF/临时脚本） =====
+w3.py
+script.py
+修复.py
+python4.exe_extracted/
+
+# ===== 图片资源（如需上传可自行删掉这几行） =====
+bg.jpg
+mn.png
+welcome_bg.png
+static/mn.png
+static/welcome.png
+
+# ===== 其他 =====
+*.log
+*.pyz
+*.egg-info/
+build/
+dist/
