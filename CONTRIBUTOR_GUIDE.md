@@ -10,7 +10,7 @@
 2. [第一次：Fork 仓库并克隆到本地](#二第一次fork-仓库并克隆到本地)
 3. [启动这个软件](#三启动这个软件)
 4. [开发与提交代码](#四开发与提交代码)
-5. [提交 Pull Request（交给负责人审核）](#五提交-pull-request交给负责人审核)
+5. [提交 Pull Request（交给审核员审核）](#五提交-pull-request交给审核员审核)
 6. [后续：同步主仓库最新代码](#六后续同步主仓库最新代码)
 7. [常见问题](#七常见问题)
 
@@ -122,7 +122,7 @@ git push origin 你的分支名
 
 ---
 
-## 五、提交 Pull Request（交给负责人审核）
+## 五、提交 Pull Request（交给审核员审核）
 
 1. 推送成功后，打开**你自己的** GitHub 仓库页面（`你的用户名/promptDojo`）
 2. 页面顶部通常会出现一个黄色提示条 **"Compare & pull request"**，点它
@@ -132,7 +132,7 @@ git push origin 你的分支名
    - **描述**：解决了什么问题、改了哪些文件、如何测试
 4. 点 **Create pull request**
 
-> 提交后，负责人（UP686）会审核。通过就合并，有问题会在 PR 下留言让你改。
+> 提交后，审核员（UP686）会审核。通过就合并，有问题会在 PR 下留言让你改。
 
 ---
 
@@ -167,7 +167,7 @@ git push origin main
 - GitHub 现在不能用账号密码 push，需要用 **Personal Access Token**。去 GitHub → Settings → Developer settings → Personal access tokens 生成，push 时密码处粘贴 token。
 
 ### Q3：遇到 `merge conflict`（合并冲突）？
-- 说明你和别人改了同一处代码。不要慌，把报错发给负责人（UP686），由他指导解决。
+- 说明你和别人改了同一处代码。不要慌，把报错发给审核员（UP686），由他指导解决。
 
 ### Q4：`streamlit` 装不上 / 启动报错？
 - 确认已激活虚拟环境（命令行前面有 `(.venv)`）
@@ -175,4 +175,4 @@ git push origin main
 
 ---
 
-遇到任何卡住的地方，直接在群里问负责人，或把报错发到 Issue。祝协作顺利！🚀
+遇到任何卡住的地方，直接在群里问审核员，或把报错发到 Issue。祝协作顺利！🚀

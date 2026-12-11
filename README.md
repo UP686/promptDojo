@@ -103,7 +103,7 @@ promptDojo/
 
 ## 五、如何贡献
 
-本项目采用 **Fork + Pull Request** 协作模式，由仓库维护者（UP686）审核合并。详细流程请见：
+本项目采用 **Fork + Pull Request** 协作模式，代码合并前由审核员（UP686）审核。详细流程请见：
 
 - **[CONTRIBUTING.md](./CONTRIBUTING.md)** — 代码提交规范与 PR 规范
 - **[CONTRIBUTOR_GUIDE.md](./CONTRIBUTOR_GUIDE.md)** — 组员从 0 到提交 PR 的操作指南
@@ -118,5 +118,5 @@ promptDojo/
 
 ## 七、团队
 
-- **UP686**（项目负责人 / 维护者）
+- **UP686**（代码审核员 / 开发者）
 - 团队成员（协作者）——见 [CONTRIBUTORS](https://github.com/UP686/promptDojo/graphs/contributors)
